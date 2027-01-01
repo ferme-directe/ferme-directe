@@ -8,7 +8,7 @@ gem "propshaft", "~> 1.3"
 # Compile le SCSS avec Dart Sass, sans Node [https://github.com/rails/dartsass-rails]
 gem "dartsass-rails", "~> 0.5.1"
 # Use postgresql as the database for Active Record
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.7"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
@@ -77,7 +77,7 @@ end
 gem "pundit", "~> 2.5"          # qui a le droit de faire quoi
 gem "geocoder", "~> 1.8"        # adresse → coordonnées, distance, rayon
 gem "matrix", "~> 0.4" # requise par prawn 2.4, absente de sa liste de dépendances
-gem "prawn", "~> 2.4" # bon de commande en PDF
+gem "prawn", "~> 2.5" # bon de commande en PDF
 gem "prawn-table", "~> 0.2.2"
 
 gem "letter_opener", "~> 1.10", group: :development # ouvre les e-mails dans le navigateur
